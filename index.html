@@ -35,11 +35,23 @@ header nav ul {
     list-style: none;
     margin: 0;
     padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 header nav ul li {
-    display: inline-block;
-    margin-right: 20px;
+    margin: 0 10px;
+}
+
+@media (max-width: 768px) {
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    header nav ul li {
+        margin: 5px 0;
+    }
 }
 
 header nav a {
@@ -49,7 +61,9 @@ header nav a {
 }
 
 header nav a:hover {
-    color:blue;
+    /* color: blue; */
+    border-bottom: 2px solid blue;
+    box-shadow: 0 2px 4px rgba(0,0,255,0.5);
 }
 #about {
     padding: 1em;
