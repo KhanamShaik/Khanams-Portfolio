@@ -29,6 +29,8 @@ header {
     color: #fff;
     padding: 1em;
     text-align: center;
+    border-radius: 10px;
+
 }
 
 header nav ul {
@@ -74,15 +76,14 @@ header nav a:hover {
      transition: background-color 0.8s ease;
      color : #fff;
         box-shadow: 0 16px 20px rgba(0, 0, 0, 0.1);
-        padding: 1em;
-     box-shadow: 0 16px 20px rgba(0, 0, 0, 0.219);
+        padding: 1em;     
         border-radius: 10px;
     margin: 0.5em;
 
 }
 
 #about1:hover {
-   background-color:  rgba(255, 255, 255, 0.8); /* Transparent sky blue on hover */
+   background-color:  rgba(255, 255, 255, 0.8); /* Transparent white blue on hover */
    color:#333
 }
 
@@ -100,7 +101,7 @@ header nav a:hover {
 }
 
 .profile:hover {
-    background-color: rgba(255, 255, 255, 0.8); /* Transparent sky blue on hover */
+    background-color: rgba(255, 255, 255, 0.8); /* Transparent white blue on hover */
     transform: scale(1.05);
     color:#333
 }
@@ -367,12 +368,57 @@ header nav a:hover {
 .social-icons a:hover {
     transform: scale(1.2);
 }
+
+/* Hamburger Menu Styles */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 0.5em;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+#nav-menu {
+    display: flex;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    #nav-menu {
+        display: none;
+        flex-direction: row;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        padding: 1em 0;
+        border-radius: 0 0 10px 10px;
+    }
+    #nav-menu.active {
+        display: flex;
+    }
+}
         </style>
 </head>
 <body>
     <header>
         <nav>
-            <ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul id="nav-menu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#publications">Publications</a></li>
@@ -538,6 +584,14 @@ header nav a:hover {
         </div>
         <p>&copy; 2025 Sameera Khanam</p>
     </footer>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>
 
