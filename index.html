@@ -400,7 +400,7 @@ header nav a:hover {
         top: 100%;
         left: 0;
         width: 100%;
-        background-color: #333;
+        background-color: #222;
         padding: 1em 0;
         border-radius: 0 0 10px 10px;
     }
@@ -585,11 +585,13 @@ header nav a:hover {
         <p>&copy; 2025 Sameera Khanam</p>
     </footer>
     <script>
-        const hamburger = document.getElementById('hamburger');
-        const navMenu = document.getElementById('nav-menu');
+        window.addEventListener('load', () => {
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
 
-        hamburger.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
+            hamburger.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
         });
     </script>
 </body>
