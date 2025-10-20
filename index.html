@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sameera Khanam - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+
+
+        /* styles.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0.5em;
+    padding: 1em;
+    background-image: url('my.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color:blue;
+}
+#about {
+    padding: 1em;
+}
+#about1 {
+    padding: 1em;
+     background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+     transition: background-color 0.8s ease;
+     color : #fff;
+        box-shadow: 0 16px 20px rgba(0, 0, 0, 0.1);
+        padding: 1em;
+     box-shadow: 0 16px 20px rgba(0, 0, 0, 0.219);
+        border-radius: 10px;
+    margin: 0.5em;
+
+}
+
+#about1:hover {
+   background-color:  rgba(255, 255, 255, 0.8); /* Transparent sky blue on hover */
+   color:#333
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+    margin: 100px 0 0;
+    padding: 1em;
+    border-radius: 10px;
+    width: 500px;
+    transition: all 0.5s ease;
+    box-shadow: 0 16px 20px rgba(0, 0, 0, 0.1);
+    color:#fff
+}
+
+.profile:hover {
+    background-color: rgba(255, 255, 255, 0.8); /* Transparent sky blue on hover */
+    transform: scale(1.05);
+    color:#333
+}
+
+@media (max-width: 768px) {
+    .profile {
+        margin: 100px auto 0;
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+#projects {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+    padding:1em;
+    margin: 0.5em;
+    margin-top: 50px;
+    border-radius: 10px;
+    color:#fff
+}
+
+#publications {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+    padding: 1em;
+    margin: 0.5em;
+    margin-top:50px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.publication-list {
+    background-color: rgba(255, 255, 255, 0.8); /* Adjusted transparency for better readability */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1em;
+    padding-left: 2em;
+    padding-bottom: 2em;
+    padding-top: 2em;
+}
+
+.publication {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue */
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 0 12px 16px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    width: 200px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.publication:hover {
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s ease;
+    transform: translateY(-5px) scale(1.05);
+    color: #333;
+}
+
+
+.project-grid {
+    background-color: rgba(255, 255, 255, 0.8); /* Adjusted transparency for better readability */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1em;
+    padding-left: 2em;
+    padding-bottom: 2em;
+    padding-top: 2em;
+}
+
+.project {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue */
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 0 12px 16px rgba(0, 0, 0, 0.1);
+
+    text-align: center;
+    width: 200px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.project:hover {
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s ease;
+    transform: translateY(-5px) scale(1.05);
+    color: #333;
+}
+
+#achievements {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+    padding: 1em;
+    margin-top: 50px;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.achievement-list {
+    background-color: rgba(255, 255, 255, 0.8); /* Adjusted transparency for better readability */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1em;
+    padding-left: 2em;
+    padding-bottom: 2em;
+    padding-top: 2em;
+}
+
+.achievement {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue */
+    padding: 1em;
+    border-radius: 10px;
+    box-shadow: 0 12px 16px rgba(0, 0, 0, 0.1);
+   align-items: center;
+    width: 200px;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.achievement:hover {
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s ease;
+    transform: translateY(-5px) scale(1.05);
+    color: #333;
+}
+
+#contact {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+    padding: 2em;
+    margin: 0.5em;
+    margin-top: 50px;
+    border-radius: 10px;
+    text-align: center;
+    color: #fff;
+}
+
+#contact h1 {
+    margin-bottom: 0.5em;
+    color: #fff;
+}
+
+#contact p {
+    margin-bottom: 2em;
+    color: #fff;
+    
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.75em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #0077b5;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact-form .checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    justify-content: center;
+}
+
+.contact-form button {
+    padding: 0.75em 1.5em;
+    background-color: blue;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #005a87;
+}
+
+@media (max-width: 768px) {
+    #contact {
+        padding: 1em;
+    }
+    .contact-form {
+        gap: 0.75em;
+    }
+    .contact-form input,
+    .contact-form textarea {
+        padding: 0.5em;
+    }
+}
+.f1 {
+    background-color: rgba(0, 0, 128, 0.5); /* Transparent navy blue for better readability */
+    padding: 1em;
+    margin: 0.5em;
+   align-items: center;
+    text-align: center;
+     margin-top: 20px;
+     color : #fff;
+
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    margin: 1em 0;
+}
+
+.social-icons a {
+    font-size: 1.5em;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a.linkedin {
+    color: #0077b5;
+}
+
+.social-icons a.email {
+    color: red
+}
+
+.social-icons a.instagram {
+    color: #e4405f;
+}
+
+.social-icons a.whatsapp {
+    color: #25d366;
+}
+
+.social-icons a.facebook {
+    color: #1877f2;
+}
+
+.social-icons a.phone {
+    color: #34b7f1;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+        </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="about">
+        <div id="about1">
+        <h1>About Me</h1>
+        <p>Hello, I'm Sameera Khanam, an Assistant Professor at Dr. VRK Women's College of Engineering and Technology. I have a strong passion for web development and a relentless drive to create impactful digital experiences. I believe in continuous learning and strive to inspire others through my work. My mission is to turn ideas into reality and make a positive difference in the tech world. I am committed to empowering others to achieve their goals and embrace innovation. Together, we can build a future where technology bridges gaps and creates opportunities for everyone.</p>
+        </div>
+        <div class="profile">
+            <div class="details">
+                <h2>Sameera Khanam</h2>
+                <p> Full Stack developer</p>
+                <p>Assistant Professor at Dr. VRK Women's College of Engineering and Technology</p>
+            </div>
+        </div>
+    </section>
+    <section id="projects">
+        <h1>My Projects</h1>
+        <div class="project-grid">
+             
+            <div class="project">
+                <h2>Coffee Menu Project</h2>
+                <p>A web application for coffee menu, built using HTML and CSS.</p>
+                <a href="https://coffee-menu-mu.vercel.app/" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>Photo Gallery Project</h2>
+                <p>A web application for displaying a photo gallery, built using HTML and tailwind CSS.</p>
+                <a href="https://photo-gallery-ashy-pi.vercel.app/" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>Real Estate Project</h2>
+                <p>A web application for real estate management, built using HTML, tailwind CSS, and JavaScript.</p>
+                <a href="https://realestate-wheat-omega.vercel.app/" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>Calculator Project</h2>
+                <p>A simple calculator built using JavaScript, HTML, and Tailwind CSS.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>Login and Registration Project</h2>
+                <p>A login and registration system built using JavaScript, HTML, and Tailwind CSS.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>Traffic Lights Project</h2>
+                <p>A simulation of traffic lights built using JavaScript, HTML, and Tailwind CSS.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>Timer Project</h2>
+                <p>A simple timer built using JavaScript, HTML and Tailwind CSS.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+            <div class="project">
+                <h2>SD Hub Clone Project</h2>
+                <p>A clone of the SD Hub website built using HTML, CSS,JavaScript  and React Js.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Project</a>
+            </div>
+        </div>
+    </section>
+    <section id="publications">
+        <h1>My Publications</h1>
+        <div class="publication-list">
+            <div class="publication">
+                <h2>Advancements in Machine Learning for Web Development</h2>
+                <p><strong>Authors:</strong> Sameera Khanam, Dr.Aqeel Mohhammed</p>
+                <p><strong>Journal:</strong> Journal of Computer Science<br><br><strong>Year:</strong> 2023</p>
+                <p><strong>Abstract:</strong> This paper explores the integration of machine learning techniques in modern web development practices.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Publication</a>
+            </div>
+            <div class="publication">
+                <h2>Responsive Design Patterns in Full-Stack Applications</h2>
+                <p><strong>Authors:</strong> Sameera Khanam,Dr.Aqeel Mohhammed</p>
+                <p><strong>Journal:</strong> International Journal of Web Technologies<br><br><strong>Year:</strong> 2023</p>
+
+                <p><strong>Abstract:</strong> A study on effective responsive design patterns for full-stack web applications.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Publication</a>
+            </div>
+            <div class="publication">
+                <h2>Security Best Practices in JavaScript Frame</h2>
+                <p><strong>Authors:</strong> Sameera Khanam,Dr.Aqeel Mohhammed </p>
+                <p><strong>Journal:</strong> Cybersecurity Journal<br><br><strong>Year:</strong> 2023</p>
+                <p><strong>Abstract:</strong> This research discusses security measures and best practices for JavaScript-based frameworks.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Publication</a>
+            </div>
+            <div class="publication">
+                <h2>AI-Driven User Interface Design</h2>
+                <p><strong>Authors:</strong> Sameera Khanam,Dr.Aqeel Mohhammed </p>
+                <p><strong>Journal:</strong> Cybersecurity Journal<br><br><strong>Year:</strong> 2023</p>
+                <p><strong>Abstract:</strong> This research discusses security measures and best practices for JavaScript-based frameworks.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Publication</a>
+            </div>
+            <div class="publication">
+                <h2>Integrating AI in Modern Web Applications</h2>
+                <p><strong>Authors:</strong> Sameera Khanam, Dr. Aqeel Mohammed</p>
+                <p><strong>Conference:</strong> International Conference on Web Technologies<br><br><strong>Year:</strong> 2024</p>
+                <p><strong>Abstract:</strong> This paper discusses the integration of artificial intelligence techniques into web applications for enhanced user experiences and functionality.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Publication</a>
+            </div>
+        </div>
+    </section>
+    <section id="achievements">
+        <h1>My Achievements</h1>
+        <div class="achievement-list">
+            <div class="achievement">
+                <h2>Workshop on Web Development</h2>
+                <p>Participated in a comprehensive workshop covering modern web technologies and best practices.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Achievement</a>
+            </div>
+            <div class="achievement">
+                <h2>Certificate in Full Stack Development</h2>
+                <p>Earned certification demonstrating proficiency in full-stack web development.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Achievement</a>
+            </div>
+            <div class="achievement">
+                <h2>Certificate in React.js</h2>
+                <p>Completed advanced certification in React.js, mastering component-based architecture and state management.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Achievement</a>
+            </div>
+            <div class="achievement">
+                <h2>Workshop on Cybersecurity</h2>
+                <p>Attended a specialized workshop on cybersecurity best practices for web applications.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Achievement</a>
+            </div>
+            <div class="achievement">
+                <h2>Best Project Award in Hackathon</h2>
+                <p>Won first place in a national hackathon for an innovative web-based solution.</p>
+                <a href="#" target="_blank"><i class="fas fa-eye"></i> View Achievement</a>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h1>Get in Touch</h1>
+        <p>If you have any questions or would like to collaborate on a project, feel free to reach out to me.</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea placeholder="Message" required></textarea>
+            <div class="checkbox-container">
+                <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                <label for="subscribe">Subscribe to newsletter</label>
+            </div>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <footer class="f1 ">
+        <p>Follow me on:</p>
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/sameera-khanam-123456789/" target="_blank" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#" class="email"><i class="fas fa-envelope"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" class="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/9154778638" target="_blank" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+            <a href="tel:9154778638" class="phone"><i class="fas fa-phone"></i></a>
+        </div>
+        <p>&copy; 2025 Sameera Khanam</p>
+    </footer>
+</body>
+</html>
+
+

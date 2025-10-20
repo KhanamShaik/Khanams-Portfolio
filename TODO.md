@@ -1,0 +1,5 @@
+- [ ] Update navigation menu to include "Publications" link
+- [ ] Add CSS styling for #publications section (transparent blue background)
+- [ ] Add CSS for .publication-grid and .publication classes (similar to projects)
+- [ ] Insert new #publications section after #projects section with 4 placeholder publications in grid format
+- [ ] Verify the new section renders correctly in the browser
